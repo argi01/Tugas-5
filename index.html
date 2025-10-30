@@ -1,0 +1,37 @@
+<script>
+// Parent Class
+class Animal {
+    constructor(name) {
+        this.name = name;
+    }
+
+    makeSound() {
+        console.log(`${this.name} membuat suara`);
+    }
+}
+
+// Child Class inheriting from Animal
+class Dog extends Animal {
+    makeSound() {
+        // Polymorphism: overriding the parent method
+        console.log(`${this.name} menggonggong: Woof Woof!`);
+    }
+}
+
+class Cat extends Animal {
+    makeSound() {
+        // Polymorphism: overriding the parent method
+        console.log(`${this.name} mengeong: Meow Meow!`);
+    }
+}
+
+// Using the classes
+const genericAnimal = new Animal("Makhluk hidup");
+genericAnimal.makeSound();
+
+const myDog = new Dog("Max");
+myDog.makeSound();
+
+const myCat = new Cat("Luna");
+myCat.makeSound();
+</script>
